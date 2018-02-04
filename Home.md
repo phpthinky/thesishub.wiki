@@ -1,5 +1,5 @@
 Welcome to the thesishub wiki!
-Thesis Hub is an online thesis management and monitoring system of all research studies of students from BISU Bilar. It stored the title of the study, abstract, researchers, date of study, committee, and examining panel. It also allowed upload of pdf and images. 
+Thesis Hub is an online thesis management and monitoring system of all research studies of students from BISU Bilar. It stored the title of the study, abstract and researchers. It also allowed to upload file like pdf and images. 
 Demo https://www.coloftech.com/thesis/index.php
 
 ### **User Guide**
